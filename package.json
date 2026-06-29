@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-prompt-logger",
+  "version": "1.0.0",
+  "description": "A Claude Code hook that logs your prompt inputs, organized by project and date",
+  "main": "log_prompt.js",
+  "scripts": {
+    "test": "echo '{\"prompt\": \"Hello Claude\", \"session_id\": \"test-001\"}' | node log_prompt.js ./test-output"
+  },
+  "keywords": [
+    "claude-code",
+    "hook",
+    "prompt-logger",
+    "claude"
+  ],
+  "license": "MIT"
+}
